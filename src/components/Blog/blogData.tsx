@@ -1,6 +1,23 @@
 import { Blog } from "@/types/blog";
 
 const blogData: Blog[] = [
+                {
+        id: 37,
+        title: "Gillies Grove: The Protection Myth",
+        paragraph: 'Some believe that "The Grove is protected" - where does this come from and what evidence is there to support it?',
+        image: "/images/blog/blog0037/cover.png",
+        alt: "Forest with yellow foliage",
+        width: 500,
+        height: 444,
+        author: {
+          name: "",
+          image: "",
+          designation: "",
+        },
+        tags: ["INFO"],
+        publishDate: "November 28, 2026",
+        blogURL: "/blog/posts/blogPage0037"
+        },
             {
         id: 36,
         title: "Grove Rove Review: October 2026",

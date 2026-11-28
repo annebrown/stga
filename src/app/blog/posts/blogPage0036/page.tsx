@@ -170,7 +170,6 @@ const BlogPage0036 = () => {
                     />
                 </div>
 
-
                 <p className="pt-8  pb-8 text-center text-2xl weight-bold text-[#165D8F] ">
                     Together we can find a better way!
                 </p>
